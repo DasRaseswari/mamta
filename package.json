@@ -9,7 +9,7 @@
 		"react-dom": "^19.0.0",
 		"react-router-dom": "^7.1.5",
 		"react-scripts": "^5.0.1",
-		"unsplash-js": "^7.0.19",
+		"unsplash-js": "^8.0.1",
 		"web-vitals": "^4.2.4"
 	},
 	"scripts": {
